@@ -1,0 +1,24 @@
+# Dependências e builds
+node_modules/
+dist/
+build/
+.next/
+coverage/
+
+# Ambiente e segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dados reais e exportações internas
+*.json.gz
+data/raw/
+data/private/
+exports/
+
+# Sistema e editores
+.DS_Store
+.vscode/
+.idea/
